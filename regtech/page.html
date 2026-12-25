@@ -1,0 +1,29 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>RegTech gap analysis demo</title>
+<style>
+:root{--ink:#1d2733;--soft:#5b6877;--line:#d9dfe5;--bg:#f6f7f9;--card:#fff;--accent:#1f4e79}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:1080px;margin:auto;padding:28px 20px 60px}h1{font-size:26px;margin:0 0 4px}h2{font-size:18px;margin:32px 0 10px}p{margin:6px 0;max-width:76ch}.soft{color:var(--soft)}
+.bar{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0}select{font:inherit;padding:7px 10px;border:1px solid var(--line);border-radius:6px;background:var(--card);max-width:100%}
+.tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}.tile{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:12px 14px}.tile b{display:block;font-size:26px;line-height:1.2}
+details{background:var(--card);border:1px solid var(--line);border-radius:8px;margin:8px 0}summary{cursor:pointer;padding:11px 14px;display:grid;grid-template-columns:150px 1fr 190px;gap:12px;align-items:center;list-style:none}summary::-webkit-details-marker{display:none}
+.id{font:13px ui-monospace,Menlo,Consolas,monospace;color:var(--accent)}.st{justify-self:end;font-size:13px;padding:2px 10px;border-radius:99px;border:1px solid}.met{color:#1b6b3a;background:#e9f5ee}.partial{color:#8a5a00;background:#fdf3dc}.explained{color:#3d4f8f;background:#eceffa}.missing{color:#a12622;background:#fcebea}
+.in{padding:4px 14px 14px;border-top:1px solid var(--line)}.el{margin:10px 0}.q{border-left:3px solid var(--line);padding-left:10px;margin-top:3px}a{color:var(--accent)}ol{padding-left:20px;margin:6px 0;color:var(--soft);font-size:13px}
+.tw{overflow-x:auto}table{border-collapse:collapse;width:100%;background:var(--card);border:1px solid var(--line)}th,td{padding:8px 12px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}th:first-child{text-align:left}
+@media(max-width:640px){.tiles{grid-template-columns:1fr 1fr}summary{grid-template-columns:1fr}.st{justify-self:start}}
+</style><main>
+<h1>RegTech gap analysis</h1><p class="soft">Checks a listed company's report against HKEX, HKMA and SFC climate and ESG clauses. The sample companies are fictional. This page shows saved results from a real {{MODEL}} run ({{DATES}}). It does not call a model. Prototype, not legal advice.</p>
+<div class="bar"><select id="co" aria-label="Company"></select><select id="reg" aria-label="Regulator"><option value="">All regulators</option><option>HKEX</option><option>HKMA</option><option>SFC</option></select><select id="stf" aria-label="Status"></select></div>
+<div class="tiles" id="tiles"></div><div id="list"></div>
+<h2>How good is it?</h2><p>Held-out test: {{N}} clause checks on two filings that were not used for tuning.</p><div class="tw"><table><thead><tr><th scope=col>System</th>{{HEAD}}</tr></thead><tbody>{{ROWS}}</tbody></table></div>
+</main><script>const D={{DATA}};
+const $=i=>document.getElementById(i),el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
+for(const[k,v]of Object.entries(D.filings)){const o=el("option",0,v);o.value=k;$("co").append(o)}
+$("stf").append(new Option("All statuses",""));for(const[k,v]of Object.entries(D.label))$("stf").append(new Option(v,k));
+function draw(){const F=Object.values(D.findings[$("co").value]).filter(f=>!$("reg").value||D.clauses[f.clause].regulator==$("reg").value);
+$("tiles").replaceChildren(...Object.entries(D.label).map(([k,v])=>{const t=el("div","tile");t.append(el("b",0,F.filter(f=>f.status==k).length),el("span","soft",v));return t}));
+$("list").replaceChildren(el("h2",0,"Checklist"),...F.filter(f=>!$("stf").value||f.status==$("stf").value).map(f=>{const c=D.clauses[f.clause],d=el("details"),s=el("summary"),b=el("div","in");s.append(el("span","id",c.id),el("span",0,c.title),el("span","st "+f.status,D.label[f.status]));
+const p=el("p",0,c.summary+" "),a=el("a",0,"Official source");a.href=c.url;p.append(a,el("span","soft"," ("+c.obligation+")"));b.append(p);
+for(const[k,t]of Object.entries(c.elements)){const e=el("div","el"),v=f.evidence[k];e.append(el("strong",0,t));e.append(el("div","q",v?"Para "+v.para+": \u201c"+v.quote+"\u201d":"Not found"));b.append(e)}
+if(f.explanation&&["explained","missing"].includes(f.status)){const e=el("div","el");e.append(el("strong",0,f.status=="missing"?"Reason given, but this requirement does not accept one":"Reason given for not disclosing"),el("div","q","Para "+f.explanation.para+": \u201c"+f.explanation.quote+"\u201d"));b.append(e)}
+const o=el("ol");f.log.forEach(l=>o.append(el("li",0,l)));b.append(el("div","soft","Audit trail"),o);d.append(s,b);return d}))}
+["co","reg","stf"].forEach(i=>$(i).onchange=draw);draw();</script></html>
