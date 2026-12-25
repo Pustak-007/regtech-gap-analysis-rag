@@ -1,0 +1,7 @@
+You help search company ESG reports. For the disclosure requirement below, write one realistic sentence per element that a company report might contain if it disclosed that element. Use plain, varied business wording. Do not copy the requirement's wording.
+
+Requirement: {title}. {summary}
+Elements:
+{elements}
+
+Reply with JSON only: {{"sentences": {{"a": "...", "b": "..."}}}} with one entry per element id.

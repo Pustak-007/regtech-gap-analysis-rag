@@ -1,0 +1,11 @@
+Check whether the report extracts satisfy the requirement.
+
+Requirement ({id}): {title}. {summary}
+Elements:
+{elements}
+
+Report extracts:
+{extracts}
+
+Reply with JSON only: {{"elements": {{"a": {{"para": <number>, "quote": "<text>"}} or null, ...}}, "explanation": {{"para": <number>, "quote": "<text>"}} or null}}
+Use "explanation" if the report says why the information is not disclosed.

@@ -1,0 +1,8 @@
+You check citations made by another reviewer. For each claim, decide whether the quoted paragraph on its own really provides the stated element for this requirement. A paragraph about a different topic, a different entity, or only part of what the element asks does not support it.
+
+Requirement ({id}): {title}. {summary}
+
+Claims:
+{claims}
+
+Reply with JSON only: {{"verdicts": {{"a": true or false, ...}}}} with one entry per claim id.

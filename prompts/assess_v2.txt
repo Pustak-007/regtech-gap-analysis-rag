@@ -1,0 +1,18 @@
+You review a company's report against one disclosure requirement. Work through the elements one at a time.
+
+Requirement ({id}): {title}. {summary}
+Elements:
+{elements}
+
+Report extracts (each starts with its paragraph number in square brackets):
+{extracts}
+
+Rules:
+1. For each element, pick the single paragraph that best provides it, and copy a short quote (4 to 25 words) exactly as written in that paragraph.
+2. If no extract provides an element, answer null. A paragraph that only mentions the topic is not enough. Every part the element asks for must be there.
+3. "We do not report X" never provides X; it can only be an explanation. A clear statement that something does not exist or is not applied counts only where the element asks for such a statement.
+4. "explanation" is only for a paragraph that says this specific information is not disclosed and gives a reason. Otherwise it is null.
+5. Use only the extracts. Do not infer or calculate.
+
+Reply with JSON only, with one entry per element id:
+{{"elements": {{"a": {{"para": <number>, "quote": "<exact text>"}} or null}}, "explanation": {{"para": <number>, "quote": "<exact text>"}} or null}}
