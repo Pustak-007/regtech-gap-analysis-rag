@@ -1,0 +1,924 @@
+{
+ "harbourline": {
+  "HKEX-C2-13": {
+   "elements": {
+    "a": [
+     4
+    ],
+    "b": [
+     5
+    ],
+    "c": [
+     6
+    ]
+   },
+   "explained": []
+  },
+  "HKEX-C2-14": {
+   "elements": {
+    "a": [
+     5
+    ],
+    "b": [
+     7
+    ],
+    "c": [
+     8
+    ]
+   },
+   "explained": []
+  },
+  "HKEX-C2-15": {
+   "elements": {
+    "a": [
+     2
+    ],
+    "b": [
+     3
+    ]
+   },
+   "explained": []
+  },
+  "HKEX-C2-A2.1": {
+   "elements": {
+    "a": [
+     10
+    ],
+    "b": [
+     11
+    ]
+   },
+   "explained": []
+  },
+  "HKEX-C2-B2.1": {
+   "elements": {
+    "a": [
+     15
+    ],
+    "b": [
+     15
+    ]
+   },
+   "explained": []
+  },
+  "HKEX-C2-B7.2": {
+   "elements": {
+    "a": [
+     37
+    ],
+    "b": [
+     37
+    ]
+   },
+   "explained": []
+  },
+  "HKEX-C2-19(a)": {
+   "elements": {
+    "a": [
+     17
+    ],
+    "b": [
+     18
+    ],
+    "c": []
+   },
+   "explained": []
+  },
+  "HKEX-C2-19(b)": {
+   "elements": {
+    "a": [
+     19
+    ],
+    "b": [
+     31
+    ]
+   },
+   "explained": []
+  },
+  "HKEX-C2-20": {
+   "elements": {
+    "a": [
+     20
+    ],
+    "b": [
+     21
+    ],
+    "c": [
+     22
+    ]
+   },
+   "explained": []
+  },
+  "HKEX-C2-21": {
+   "elements": {
+    "a": [
+     23
+    ],
+    "b": [
+     24
+    ]
+   },
+   "explained": []
+  },
+  "HKEX-C2-22": {
+   "elements": {
+    "a": [
+     25
+    ],
+    "b": [
+     26
+    ],
+    "c": [
+     27
+    ]
+   },
+   "explained": []
+  },
+  "HKEX-C2-24": {
+   "elements": {
+    "a": [
+     28
+    ],
+    "b": []
+   },
+   "explained": []
+  },
+  "HKEX-C2-26": {
+   "elements": {
+    "a": [],
+    "b": [],
+    "c": []
+   },
+   "explained": [
+    29
+   ]
+  },
+  "HKEX-C2-27": {
+   "elements": {
+    "a": [
+     30
+    ],
+    "b": [
+     31
+    ],
+    "c": [
+     31
+    ]
+   },
+   "explained": []
+  },
+  "HKEX-C2-28(a)": {
+   "elements": {
+    "a": [
+     12
+    ]
+   },
+   "explained": []
+  },
+  "HKEX-C2-28(b)": {
+   "elements": {
+    "a": [
+     13
+    ]
+   },
+   "explained": []
+  },
+  "HKEX-C2-28(c)": {
+   "elements": {
+    "a": []
+   },
+   "explained": [
+    14
+   ]
+  },
+  "HKEX-C2-29": {
+   "elements": {
+    "a": [
+     7
+    ],
+    "b": [
+     13
+    ]
+   },
+   "explained": []
+  },
+  "HKEX-C2-31": {
+   "elements": {
+    "a": [],
+    "b": [
+     24
+    ]
+   },
+   "explained": []
+  },
+  "HKEX-C2-33": {
+   "elements": {
+    "a": [
+     27
+    ]
+   },
+   "explained": []
+  },
+  "HKEX-C2-34": {
+   "elements": {
+    "a": [
+     32
+    ],
+    "b": [
+     32
+    ]
+   },
+   "explained": []
+  },
+  "HKEX-C2-35": {
+   "elements": {
+    "a": []
+   },
+   "explained": []
+  },
+  "HKEX-C2-37": {
+   "elements": {
+    "a": [
+     34
+    ],
+    "b": [
+     34
+    ],
+    "c": []
+   },
+   "explained": []
+  },
+  "HKEX-C2-39": {
+   "elements": {
+    "a": [
+     35
+    ],
+    "b": [
+     36
+    ]
+   },
+   "explained": []
+  }
+ },
+ "pearl_lantern": {
+  "HKEX-C2-13": {
+   "elements": {
+    "a": [
+     3
+    ],
+    "b": [
+     4
+    ],
+    "c": []
+   },
+   "explained": []
+  },
+  "HKEX-C2-14": {
+   "elements": {
+    "a": [
+     4
+    ],
+    "b": [
+     5
+    ],
+    "c": [
+     6
+    ]
+   },
+   "explained": []
+  },
+  "HKEX-C2-15": {
+   "elements": {
+    "a": [
+     2
+    ],
+    "b": []
+   },
+   "explained": []
+  },
+  "HKEX-C2-A2.1": {
+   "elements": {
+    "a": [
+     7
+    ],
+    "b": []
+   },
+   "explained": []
+  },
+  "HKEX-C2-B2.1": {
+   "elements": {
+    "a": [],
+    "b": []
+   },
+   "explained": []
+  },
+  "HKEX-C2-B7.2": {
+   "elements": {
+    "a": [
+     9
+    ],
+    "b": [
+     10
+    ]
+   },
+   "explained": []
+  },
+  "HKEX-C2-19(a)": {
+   "elements": {
+    "a": [
+     11
+    ],
+    "b": [
+     12
+    ],
+    "c": [
+     13
+    ]
+   },
+   "explained": []
+  },
+  "HKEX-C2-19(b)": {
+   "elements": {
+    "a": [
+     14
+    ],
+    "b": [
+     15
+    ]
+   },
+   "explained": []
+  },
+  "HKEX-C2-20": {
+   "elements": {
+    "a": [
+     16
+    ],
+    "b": [
+     17
+    ],
+    "c": []
+   },
+   "explained": []
+  },
+  "HKEX-C2-21": {
+   "elements": {
+    "a": [
+     18
+    ],
+    "b": [
+     19
+    ]
+   },
+   "explained": []
+  },
+  "HKEX-C2-22": {
+   "elements": {
+    "a": [
+     22
+    ],
+    "b": [
+     23
+    ],
+    "c": [
+     24
+    ]
+   },
+   "explained": []
+  },
+  "HKEX-C2-24": {
+   "elements": {
+    "a": [
+     25
+    ],
+    "b": [
+     25
+    ]
+   },
+   "explained": []
+  },
+  "HKEX-C2-26": {
+   "elements": {
+    "a": [
+     26
+    ],
+    "b": [
+     27
+    ],
+    "c": [
+     28
+    ]
+   },
+   "explained": []
+  },
+  "HKEX-C2-27": {
+   "elements": {
+    "a": [
+     30
+    ],
+    "b": [],
+    "c": [
+     31
+    ]
+   },
+   "explained": []
+  },
+  "HKEX-C2-28(a)": {
+   "elements": {
+    "a": [
+     36
+    ]
+   },
+   "explained": []
+  },
+  "HKEX-C2-28(b)": {
+   "elements": {
+    "a": [
+     37
+    ]
+   },
+   "explained": []
+  },
+  "HKEX-C2-28(c)": {
+   "elements": {
+    "a": [
+     38
+    ]
+   },
+   "explained": []
+  },
+  "HKEX-C2-29": {
+   "elements": {
+    "a": [
+     5
+    ],
+    "b": []
+   },
+   "explained": []
+  },
+  "HKEX-C2-31": {
+   "elements": {
+    "a": [
+     21
+    ],
+    "b": [
+     21
+    ]
+   },
+   "explained": []
+  },
+  "HKEX-C2-33": {
+   "elements": {
+    "a": [
+     39
+    ]
+   },
+   "explained": []
+  },
+  "HKEX-C2-34": {
+   "elements": {
+    "a": [],
+    "b": []
+   },
+   "explained": []
+  },
+  "HKEX-C2-35": {
+   "elements": {
+    "a": [
+     40
+    ]
+   },
+   "explained": []
+  },
+  "HKEX-C2-37": {
+   "elements": {
+    "a": [
+     41
+    ],
+    "b": [
+     41
+    ],
+    "c": [
+     41
+    ]
+   },
+   "explained": []
+  },
+  "HKEX-C2-39": {
+   "elements": {
+    "a": [],
+    "b": []
+   },
+   "explained": []
+  },
+  "HKMA-GS1-3.1.5": {
+   "elements": {
+    "a": [
+     14
+    ],
+    "b": [
+     14
+    ]
+   },
+   "explained": []
+  },
+  "HKMA-GS1-3.2.3": {
+   "elements": {
+    "a": [
+     12
+    ],
+    "b": []
+   },
+   "explained": []
+  },
+  "HKMA-GS1-3.2.6": {
+   "elements": {
+    "a": [
+     32
+    ],
+    "b": [
+     32
+    ]
+   },
+   "explained": []
+  },
+  "HKMA-GS1-5.1.3": {
+   "elements": {
+    "a": [
+     33
+    ],
+    "b": [
+     14,
+     33
+    ],
+    "c": []
+   },
+   "explained": []
+  },
+  "HKMA-GS1-5.3.4": {
+   "elements": {
+    "a": [
+     26
+    ],
+    "b": [
+     29
+    ]
+   },
+   "explained": []
+  },
+  "HKMA-GS1-5.4.3": {
+   "elements": {
+    "a": [
+     20
+    ],
+    "b": [
+     21
+    ]
+   },
+   "explained": []
+  },
+  "HKMA-GS1-5.5.4": {
+   "elements": {
+    "a": [
+     34
+    ]
+   },
+   "explained": []
+  },
+  "HKMA-GS1-6.2.1": {
+   "elements": {
+    "a": [
+     35
+    ]
+   },
+   "explained": []
+  }
+ },
+ "kestrel_ridge": {
+  "HKEX-C2-13": {
+   "elements": {
+    "a": [
+     3
+    ],
+    "b": [],
+    "c": [
+     4,
+     12
+    ]
+   },
+   "explained": []
+  },
+  "HKEX-C2-14": {
+   "elements": {
+    "a": [],
+    "b": [],
+    "c": []
+   },
+   "explained": []
+  },
+  "HKEX-C2-15": {
+   "elements": {
+    "a": [
+     2
+    ],
+    "b": [
+     2
+    ]
+   },
+   "explained": []
+  },
+  "HKEX-C2-A2.1": {
+   "elements": {
+    "a": [
+     5
+    ],
+    "b": [
+     6
+    ]
+   },
+   "explained": []
+  },
+  "HKEX-C2-B2.1": {
+   "elements": {
+    "a": [
+     7
+    ],
+    "b": []
+   },
+   "explained": []
+  },
+  "HKEX-C2-B7.2": {
+   "elements": {
+    "a": [
+     8
+    ],
+    "b": [
+     9
+    ]
+   },
+   "explained": []
+  },
+  "HKEX-C2-19(a)": {
+   "elements": {
+    "a": [
+     10
+    ],
+    "b": [
+     11
+    ],
+    "c": []
+   },
+   "explained": []
+  },
+  "HKEX-C2-19(b)": {
+   "elements": {
+    "a": [
+     13
+    ],
+    "b": [
+     30
+    ]
+   },
+   "explained": []
+  },
+  "HKEX-C2-20": {
+   "elements": {
+    "a": [
+     15,
+     18
+    ],
+    "b": [],
+    "c": [
+     16
+    ]
+   },
+   "explained": []
+  },
+  "HKEX-C2-21": {
+   "elements": {
+    "a": [],
+    "b": [
+     15,
+     18
+    ]
+   },
+   "explained": []
+  },
+  "HKEX-C2-22": {
+   "elements": {
+    "a": [
+     19
+    ],
+    "b": [],
+    "c": [
+     14
+    ]
+   },
+   "explained": []
+  },
+  "HKEX-C2-24": {
+   "elements": {
+    "a": [],
+    "b": []
+   },
+   "explained": [
+    28
+   ]
+  },
+  "HKEX-C2-26": {
+   "elements": {
+    "a": [],
+    "b": [],
+    "c": []
+   },
+   "explained": [
+    24
+   ]
+  },
+  "HKEX-C2-27": {
+   "elements": {
+    "a": [
+     29
+    ],
+    "b": [
+     30
+    ],
+    "c": [
+     30
+    ]
+   },
+   "explained": []
+  },
+  "HKEX-C2-28(a)": {
+   "elements": {
+    "a": [
+     31
+    ]
+   },
+   "explained": []
+  },
+  "HKEX-C2-28(b)": {
+   "elements": {
+    "a": []
+   },
+   "explained": [
+    32
+   ]
+  },
+  "HKEX-C2-28(c)": {
+   "elements": {
+    "a": [
+     33
+    ]
+   },
+   "explained": []
+  },
+  "HKEX-C2-29": {
+   "elements": {
+    "a": [],
+    "b": []
+   },
+   "explained": []
+  },
+  "HKEX-C2-31": {
+   "elements": {
+    "a": [],
+    "b": []
+   },
+   "explained": []
+  },
+  "HKEX-C2-33": {
+   "elements": {
+    "a": []
+   },
+   "explained": [
+    34
+   ]
+  },
+  "HKEX-C2-34": {
+   "elements": {
+    "a": [
+     35
+    ],
+    "b": [
+     35
+    ]
+   },
+   "explained": []
+  },
+  "HKEX-C2-35": {
+   "elements": {
+    "a": [
+     36
+    ]
+   },
+   "explained": []
+  },
+  "HKEX-C2-37": {
+   "elements": {
+    "a": [
+     37
+    ],
+    "b": [],
+    "c": [
+     37
+    ]
+   },
+   "explained": []
+  },
+  "HKEX-C2-39": {
+   "elements": {
+    "a": [
+     38
+    ],
+    "b": []
+   },
+   "explained": []
+  },
+  "SFC-21EC31-10": {
+   "elements": {
+    "a": [
+     10
+    ],
+    "b": [
+     12
+    ],
+    "c": [
+     11
+    ]
+   },
+   "explained": []
+  },
+  "SFC-21EC31-11": {
+   "elements": {
+    "a": [
+     13
+    ],
+    "b": [
+     14
+    ],
+    "c": []
+   },
+   "explained": []
+  },
+  "SFC-21EC31-13": {
+   "elements": {
+    "a": [
+     18
+    ],
+    "b": [
+     19
+    ],
+    "c": []
+   },
+   "explained": []
+  },
+  "SFC-21EC31-17": {
+   "elements": {
+    "a": [
+     21
+    ]
+   },
+   "explained": []
+  },
+  "SFC-21EC31-18(i)": {
+   "elements": {
+    "a": [
+     22
+    ],
+    "b": [
+     23
+    ]
+   },
+   "explained": []
+  },
+  "SFC-21EC31-22(iii)": {
+   "elements": {
+    "a": [
+     27
+    ],
+    "b": []
+   },
+   "explained": []
+  },
+  "SFC-21EC31-25": {
+   "elements": {
+    "a": [
+     20
+    ]
+   },
+   "explained": []
+  },
+  "SFC-21EC31-26(ii)": {
+   "elements": {
+    "a": [
+     25
+    ],
+    "b": [
+     26
+    ],
+    "c": []
+   },
+   "explained": []
+  }
+ }
+}
