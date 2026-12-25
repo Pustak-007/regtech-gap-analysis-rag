@@ -1,0 +1,606 @@
+[
+ {
+  "id": "HKEX-C2-13",
+  "regulator": "HKEX",
+  "instrument": "Listing Rules Appendix C2 (ESG Reporting Code)",
+  "ref": "13",
+  "title": "Board statement on ESG",
+  "obligation": "mandatory",
+  "summary": "The board must say how it oversees ESG, how it ranks material issues, and how it tracks progress.",
+  "elements": {
+   "a": "Board oversight of ESG is stated",
+   "b": "How material ESG issues are evaluated or prioritised",
+   "c": "How the board reviews progress against ESG goals"
+  },
+  "anchor": "A statement from the board",
+  "url": "https://www.hkex.com.hk/-/media/HKEX-Market/News/Market-Consultations/2016-Present/April-2023-Climate-related-Disclosures/Conclusions-Apr-2024/cp202304cc.pdf"
+ },
+ {
+  "id": "HKEX-C2-14",
+  "regulator": "HKEX",
+  "instrument": "Listing Rules Appendix C2 (ESG Reporting Code)",
+  "ref": "14",
+  "title": "Reporting principles applied",
+  "obligation": "mandatory",
+  "summary": "The report must show how materiality, quantitative and consistency principles were applied.",
+  "elements": {
+   "a": "Process used to identify material ESG factors",
+   "b": "Standards or conversion-factor sources used for emissions or energy figures",
+   "c": "Changes in methods or KPIs, or a statement that there were none"
+  },
+  "anchor": "application of the following Reporting",
+  "url": "https://www.hkex.com.hk/-/media/HKEX-Market/News/Market-Consultations/2016-Present/April-2023-Climate-related-Disclosures/Conclusions-Apr-2024/cp202304cc.pdf"
+ },
+ {
+  "id": "HKEX-C2-15",
+  "regulator": "HKEX",
+  "instrument": "Listing Rules Appendix C2 (ESG Reporting Code)",
+  "ref": "15",
+  "title": "Reporting boundary",
+  "obligation": "mandatory",
+  "summary": "The report must describe what is inside its scope and how that scope was chosen.",
+  "elements": {
+   "a": "Which entities or operations are covered",
+   "b": "How the entities or operations were chosen"
+  },
+  "anchor": "reporting boundaries of the ESG report",
+  "url": "https://www.hkex.com.hk/-/media/HKEX-Market/News/Market-Consultations/2016-Present/April-2023-Climate-related-Disclosures/Conclusions-Apr-2024/cp202304cc.pdf"
+ },
+ {
+  "id": "HKEX-C2-A2.1",
+  "regulator": "HKEX",
+  "instrument": "Listing Rules Appendix C2 (ESG Reporting Code)",
+  "ref": "A2.1",
+  "title": "Energy use",
+  "obligation": "comply-or-explain",
+  "summary": "Energy use by type, in total and as an intensity.",
+  "elements": {
+   "a": "Total energy use by type",
+   "b": "Energy intensity (per unit, employee or similar)"
+  },
+  "anchor": "energy consumption by type",
+  "url": "https://www.hkex.com.hk/-/media/HKEX-Market/News/Market-Consultations/2016-Present/April-2023-Climate-related-Disclosures/Conclusions-Apr-2024/cp202304cc.pdf"
+ },
+ {
+  "id": "HKEX-C2-B2.1",
+  "regulator": "HKEX",
+  "instrument": "Listing Rules Appendix C2 (ESG Reporting Code)",
+  "ref": "B2.1",
+  "title": "Work-related deaths",
+  "obligation": "comply-or-explain",
+  "summary": "Number and rate of work-related deaths over three years.",
+  "elements": {
+   "a": "Number of work-related deaths for each of the past three years",
+   "b": "Rate of work-related deaths"
+  },
+  "anchor": "work-related fatalities",
+  "url": "https://www.hkex.com.hk/-/media/HKEX-Market/News/Market-Consultations/2016-Present/April-2023-Climate-related-Disclosures/Conclusions-Apr-2024/cp202304cc.pdf"
+ },
+ {
+  "id": "HKEX-C2-B7.2",
+  "regulator": "HKEX",
+  "instrument": "Listing Rules Appendix C2 (ESG Reporting Code)",
+  "ref": "B7.2",
+  "title": "Anti-corruption controls",
+  "obligation": "comply-or-explain",
+  "summary": "Preventive and whistle-blowing measures and how they are run and checked.",
+  "elements": {
+   "a": "Preventive anti-corruption measures or whistle-blowing procedures",
+   "b": "How those measures are implemented or monitored"
+  },
+  "anchor": "whistle-blowing",
+  "url": "https://www.hkex.com.hk/-/media/HKEX-Market/News/Market-Consultations/2016-Present/April-2023-Climate-related-Disclosures/Conclusions-Apr-2024/cp202304cc.pdf"
+ },
+ {
+  "id": "HKEX-C2-19(a)",
+  "regulator": "HKEX",
+  "instrument": "Listing Rules Appendix C2 (ESG Reporting Code)",
+  "ref": "19(a)",
+  "title": "Climate governance body",
+  "obligation": "comply-or-explain",
+  "summary": "Who oversees climate matters, how they are informed, and whether they have the skills.",
+  "elements": {
+   "a": "Named body or person responsible for climate oversight",
+   "b": "How and how often that body is informed about climate matters",
+   "c": "How the body makes sure it has suitable climate skills"
+  },
+  "anchor": "governance body(s)",
+  "url": "https://www.hkex.com.hk/-/media/HKEX-Market/News/Market-Consultations/2016-Present/April-2023-Climate-related-Disclosures/Conclusions-Apr-2024/cp202304cc.pdf"
+ },
+ {
+  "id": "HKEX-C2-19(b)",
+  "regulator": "HKEX",
+  "instrument": "Listing Rules Appendix C2 (ESG Reporting Code)",
+  "ref": "19(b)",
+  "title": "Management's climate role",
+  "obligation": "comply-or-explain",
+  "summary": "Management's delegated role and the controls that support oversight.",
+  "elements": {
+   "a": "Climate role delegated to a management position or committee",
+   "b": "Climate controls or procedures built into other internal functions"
+  },
+  "anchor": "management-level committee",
+  "url": "https://www.hkex.com.hk/-/media/HKEX-Market/News/Market-Consultations/2016-Present/April-2023-Climate-related-Disclosures/Conclusions-Apr-2024/cp202304cc.pdf"
+ },
+ {
+  "id": "HKEX-C2-20",
+  "regulator": "HKEX",
+  "instrument": "Listing Rules Appendix C2 (ESG Reporting Code)",
+  "ref": "20",
+  "title": "Climate risks and time horizons",
+  "obligation": "comply-or-explain",
+  "summary": "Climate risks and opportunities, their type, and when they are expected to bite.",
+  "elements": {
+   "a": "Specific climate risks or opportunities described",
+   "b": "Risks classified as physical or transition",
+   "c": "Short, medium and long term defined or applied to the risks"
+  },
+  "anchor": "climate-related physical risk or climate-related",
+  "url": "https://www.hkex.com.hk/-/media/HKEX-Market/News/Market-Consultations/2016-Present/April-2023-Climate-related-Disclosures/Conclusions-Apr-2024/cp202304cc.pdf"
+ },
+ {
+  "id": "HKEX-C2-21",
+  "regulator": "HKEX",
+  "instrument": "Listing Rules Appendix C2 (ESG Reporting Code)",
+  "ref": "21",
+  "title": "Business model and value chain",
+  "obligation": "comply-or-explain",
+  "summary": "Effects on the business model and value chain and where they are concentrated.",
+  "elements": {
+   "a": "Effects on the issuer's business model or value chain",
+   "b": "Where in the business the risks are concentrated"
+  },
+  "anchor": "business model and value chain",
+  "url": "https://www.hkex.com.hk/-/media/HKEX-Market/News/Market-Consultations/2016-Present/April-2023-Climate-related-Disclosures/Conclusions-Apr-2024/cp202304cc.pdf"
+ },
+ {
+  "id": "HKEX-C2-22",
+  "regulator": "HKEX",
+  "instrument": "Listing Rules Appendix C2 (ESG Reporting Code)",
+  "ref": "22",
+  "title": "Strategy, transition plan, resourcing",
+  "obligation": "comply-or-explain",
+  "summary": "How the issuer responds, its transition plan (or a statement that it has none), and resourcing.",
+  "elements": {
+   "a": "Actions taken or planned in response to climate risks",
+   "b": "A transition plan, or a statement that there is none",
+   "c": "How the response is resourced"
+  },
+  "anchor": "transition plan",
+  "url": "https://www.hkex.com.hk/-/media/HKEX-Market/News/Market-Consultations/2016-Present/April-2023-Climate-related-Disclosures/Conclusions-Apr-2024/cp202304cc.pdf"
+ },
+ {
+  "id": "HKEX-C2-24",
+  "regulator": "HKEX",
+  "instrument": "Listing Rules Appendix C2 (ESG Reporting Code)",
+  "ref": "24",
+  "title": "Current financial effects",
+  "obligation": "comply-or-explain",
+  "summary": "Effect on this year's financial statements and risk of material adjustment next year.",
+  "elements": {
+   "a": "Effect of climate matters on this period's results, position or cash flows",
+   "b": "Whether a material adjustment to carrying amounts is likely next year"
+  },
+  "anchor": "carrying amounts of assets and liabilities",
+  "url": "https://www.hkex.com.hk/-/media/HKEX-Market/News/Market-Consultations/2016-Present/April-2023-Climate-related-Disclosures/Conclusions-Apr-2024/cp202304cc.pdf"
+ },
+ {
+  "id": "HKEX-C2-26",
+  "regulator": "HKEX",
+  "instrument": "Listing Rules Appendix C2 (ESG Reporting Code)",
+  "ref": "26",
+  "title": "Climate resilience and scenarios",
+  "obligation": "comply-or-explain",
+  "summary": "Scenario analysis of the issuer's own strategy: scenarios, timing and assumptions, and implications.",
+  "elements": {
+   "a": "Which climate scenarios were used",
+   "b": "When the analysis was done, its time horizon or key assumptions",
+   "c": "What the results mean for strategy or resilience"
+  },
+  "anchor": "climate-related scenario analysis",
+  "url": "https://www.hkex.com.hk/-/media/HKEX-Market/News/Market-Consultations/2016-Present/April-2023-Climate-related-Disclosures/Conclusions-Apr-2024/cp202304cc.pdf"
+ },
+ {
+  "id": "HKEX-C2-27",
+  "regulator": "HKEX",
+  "instrument": "Listing Rules Appendix C2 (ESG Reporting Code)",
+  "ref": "27",
+  "title": "Climate risk process",
+  "obligation": "comply-or-explain",
+  "summary": "How climate risks are identified, ranked against other risks and built into overall risk management.",
+  "elements": {
+   "a": "Process to identify or assess climate risks",
+   "b": "How climate risks are prioritised relative to other risks",
+   "c": "Climate risk process is integrated into overall risk management"
+  },
+  "anchor": "integrated into and",
+  "url": "https://www.hkex.com.hk/-/media/HKEX-Market/News/Market-Consultations/2016-Present/April-2023-Climate-related-Disclosures/Conclusions-Apr-2024/cp202304cc.pdf"
+ },
+ {
+  "id": "HKEX-C2-28(a)",
+  "regulator": "HKEX",
+  "instrument": "Listing Rules Appendix C2 (ESG Reporting Code)",
+  "ref": "28(a)",
+  "title": "Scope 1 emissions",
+  "obligation": "mandatory",
+  "summary": "Gross Scope 1 emissions in tonnes of CO2 equivalent.",
+  "elements": {
+   "a": "Issuer's own Scope 1 (direct) emissions figure"
+  },
+  "anchor": "Scope 1 greenhouse gas emissions",
+  "url": "https://www.hkex.com.hk/-/media/HKEX-Market/News/Market-Consultations/2016-Present/April-2023-Climate-related-Disclosures/Conclusions-Apr-2024/cp202304cc.pdf"
+ },
+ {
+  "id": "HKEX-C2-28(b)",
+  "regulator": "HKEX",
+  "instrument": "Listing Rules Appendix C2 (ESG Reporting Code)",
+  "ref": "28(b)",
+  "title": "Scope 2 emissions",
+  "obligation": "mandatory",
+  "summary": "Gross Scope 2 emissions in tonnes of CO2 equivalent.",
+  "elements": {
+   "a": "Issuer's own Scope 2 (purchased energy) emissions figure"
+  },
+  "anchor": "Scope 2 greenhouse gas emissions",
+  "url": "https://www.hkex.com.hk/-/media/HKEX-Market/News/Market-Consultations/2016-Present/April-2023-Climate-related-Disclosures/Conclusions-Apr-2024/cp202304cc.pdf"
+ },
+ {
+  "id": "HKEX-C2-28(c)",
+  "regulator": "HKEX",
+  "instrument": "Listing Rules Appendix C2 (ESG Reporting Code)",
+  "ref": "28(c)",
+  "title": "Scope 3 emissions",
+  "obligation": "comply-or-explain",
+  "summary": "Gross Scope 3 emissions in tonnes of CO2 equivalent.",
+  "elements": {
+   "a": "Issuer's Scope 3 (value chain) emissions figure"
+  },
+  "anchor": "Scope 3 greenhouse gas emissions",
+  "url": "https://www.hkex.com.hk/-/media/HKEX-Market/News/Market-Consultations/2016-Present/April-2023-Climate-related-Disclosures/Conclusions-Apr-2024/cp202304cc.pdf"
+ },
+ {
+  "id": "HKEX-C2-29",
+  "regulator": "HKEX",
+  "instrument": "Listing Rules Appendix C2 (ESG Reporting Code)",
+  "ref": "29",
+  "title": "Emissions measurement approach",
+  "obligation": "mandatory",
+  "summary": "Measurement standard and approach, and location-based Scope 2.",
+  "elements": {
+   "a": "Measurement standard or approach for the issuer's own emissions",
+   "b": "Scope 2 reported on a location (grid average) basis"
+  },
+  "anchor": "location-based Scope 2",
+  "url": "https://www.hkex.com.hk/-/media/HKEX-Market/News/Market-Consultations/2016-Present/April-2023-Climate-related-Disclosures/Conclusions-Apr-2024/cp202304cc.pdf"
+ },
+ {
+  "id": "HKEX-C2-31",
+  "regulator": "HKEX",
+  "instrument": "Listing Rules Appendix C2 (ESG Reporting Code)",
+  "ref": "31",
+  "title": "Assets exposed to physical risk",
+  "obligation": "comply-or-explain",
+  "summary": "Amount and share of assets or activities exposed to physical climate risk.",
+  "elements": {
+   "a": "Amount of assets or activities exposed to physical risk",
+   "b": "Percentage of assets or activities exposed to physical risk"
+  },
+  "anchor": "vulnerable to climate-related physical risks",
+  "url": "https://www.hkex.com.hk/-/media/HKEX-Market/News/Market-Consultations/2016-Present/April-2023-Climate-related-Disclosures/Conclusions-Apr-2024/cp202304cc.pdf"
+ },
+ {
+  "id": "HKEX-C2-33",
+  "regulator": "HKEX",
+  "instrument": "Listing Rules Appendix C2 (ESG Reporting Code)",
+  "ref": "33",
+  "title": "Climate capital deployment",
+  "obligation": "comply-or-explain",
+  "summary": "Money put towards climate risks and opportunities.",
+  "elements": {
+   "a": "Amount spent, financed or invested for climate risks or opportunities"
+  },
+  "anchor": "amount of capital expenditure, financing or investment",
+  "url": "https://www.hkex.com.hk/-/media/HKEX-Market/News/Market-Consultations/2016-Present/April-2023-Climate-related-Disclosures/Conclusions-Apr-2024/cp202304cc.pdf"
+ },
+ {
+  "id": "HKEX-C2-34",
+  "regulator": "HKEX",
+  "instrument": "Listing Rules Appendix C2 (ESG Reporting Code)",
+  "ref": "34",
+  "title": "Internal carbon price",
+  "obligation": "comply-or-explain",
+  "summary": "Whether and how a carbon price is used, and the price, or a statement that none is applied.",
+  "elements": {
+   "a": "How a carbon price is used, or a statement that none is applied",
+   "b": "Price per tonne used, or a statement that none is applied"
+  },
+  "anchor": "applying a carbon price",
+  "url": "https://www.hkex.com.hk/-/media/HKEX-Market/News/Market-Consultations/2016-Present/April-2023-Climate-related-Disclosures/Conclusions-Apr-2024/cp202304cc.pdf"
+ },
+ {
+  "id": "HKEX-C2-35",
+  "regulator": "HKEX",
+  "instrument": "Listing Rules Appendix C2 (ESG Reporting Code)",
+  "ref": "35",
+  "title": "Climate in remuneration",
+  "obligation": "comply-or-explain",
+  "summary": "Whether climate affects pay, or a negative statement.",
+  "elements": {
+   "a": "Whether climate considerations affect remuneration, including a statement that they do not"
+  },
+  "anchor": "factored",
+  "url": "https://www.hkex.com.hk/-/media/HKEX-Market/News/Market-Consultations/2016-Present/April-2023-Climate-related-Disclosures/Conclusions-Apr-2024/cp202304cc.pdf"
+ },
+ {
+  "id": "HKEX-C2-37",
+  "regulator": "HKEX",
+  "instrument": "Listing Rules Appendix C2 (ESG Reporting Code)",
+  "ref": "37",
+  "title": "Climate targets",
+  "obligation": "comply-or-explain",
+  "summary": "Climate targets with metric, period, base period and type.",
+  "elements": {
+   "a": "Climate target with a stated metric",
+   "b": "Target period and base period",
+   "c": "Whether the target is absolute or intensity based"
+  },
+  "anchor": "metric used to set the target",
+  "url": "https://www.hkex.com.hk/-/media/HKEX-Market/News/Market-Consultations/2016-Present/April-2023-Climate-related-Disclosures/Conclusions-Apr-2024/cp202304cc.pdf"
+ },
+ {
+  "id": "HKEX-C2-39",
+  "regulator": "HKEX",
+  "instrument": "Listing Rules Appendix C2 (ESG Reporting Code)",
+  "ref": "39",
+  "title": "Performance against targets",
+  "obligation": "comply-or-explain",
+  "summary": "Progress on each target and analysis of the trend.",
+  "elements": {
+   "a": "Performance against the climate target",
+   "b": "Analysis of trends or reasons for changes"
+  },
+  "anchor": "performance against each climate-related",
+  "url": "https://www.hkex.com.hk/-/media/HKEX-Market/News/Market-Consultations/2016-Present/April-2023-Climate-related-Disclosures/Conclusions-Apr-2024/cp202304cc.pdf"
+ },
+ {
+  "id": "HKMA-GS1-3.1.5",
+  "regulator": "HKMA",
+  "instrument": "SPM GS-1 Climate Risk Management, V.1 (30.12.2021)",
+  "ref": "3.1.5",
+  "title": "Designated climate risk personnel",
+  "obligation": "supervisory guidance",
+  "summary": "Named people or a committee with authority and know-how for climate risk.",
+  "elements": {
+   "a": "Personnel or committee designated for climate risk",
+   "b": "They have sufficient authority or relevant expertise"
+  },
+  "anchor": "designate",
+  "url": "https://brdr.hkma.gov.hk/eng/doc-ldg/docId/getPdf/20211230-2-EN/GS-1.pdf"
+ },
+ {
+  "id": "HKMA-GS1-3.2.3",
+  "regulator": "HKMA",
+  "instrument": "SPM GS-1 Climate Risk Management, V.1 (30.12.2021)",
+  "ref": "3.2.3",
+  "title": "Climate information to the board",
+  "obligation": "supervisory guidance",
+  "summary": "The board regularly gets climate information and policy updates.",
+  "elements": {
+   "a": "Board or its committee regularly receives climate management information",
+   "b": "Board receives updates on climate policy or regulatory developments"
+  },
+  "anchor": "regularly be provided with relevant management",
+  "url": "https://brdr.hkma.gov.hk/eng/doc-ldg/docId/getPdf/20211230-2-EN/GS-1.pdf"
+ },
+ {
+  "id": "HKMA-GS1-3.2.6",
+  "regulator": "HKMA",
+  "instrument": "SPM GS-1 Climate Risk Management, V.1 (30.12.2021)",
+  "ref": "3.2.6",
+  "title": "Climate in risk appetite",
+  "obligation": "supervisory guidance",
+  "summary": "Climate in the risk appetite statement, moving towards numeric metrics.",
+  "elements": {
+   "a": "Climate risk is in the risk appetite statement",
+   "b": "Quantitative climate metric or limit"
+  },
+  "anchor": "reflected explicitly in the RAS",
+  "url": "https://brdr.hkma.gov.hk/eng/doc-ldg/docId/getPdf/20211230-2-EN/GS-1.pdf"
+ },
+ {
+  "id": "HKMA-GS1-5.1.3",
+  "regulator": "HKMA",
+  "instrument": "SPM GS-1 Climate Risk Management, V.1 (30.12.2021)",
+  "ref": "5.1.3",
+  "title": "Three lines of defence",
+  "obligation": "supervisory guidance",
+  "summary": "Climate risk duties split over business, risk/compliance and audit.",
+  "elements": {
+   "a": "First line (business units) climate duties",
+   "b": "Second line (risk or compliance) climate duties",
+   "c": "Third line (internal audit) climate duties"
+  },
+  "anchor": "three lines of defence",
+  "url": "https://brdr.hkma.gov.hk/eng/doc-ldg/docId/getPdf/20211230-2-EN/GS-1.pdf"
+ },
+ {
+  "id": "HKMA-GS1-5.3.4",
+  "regulator": "HKMA",
+  "instrument": "SPM GS-1 Climate Risk Management, V.1 (30.12.2021)",
+  "ref": "5.3.4",
+  "title": "Scenario design",
+  "obligation": "supervisory guidance",
+  "summary": "Several scenarios covering physical and transition risk.",
+  "elements": {
+   "a": "More than one climate scenario used",
+   "b": "Both physical and transition risks covered in the scenario work"
+  },
+  "anchor": "Multiple scenarios",
+  "url": "https://brdr.hkma.gov.hk/eng/doc-ldg/docId/getPdf/20211230-2-EN/GS-1.pdf"
+ },
+ {
+  "id": "HKMA-GS1-5.4.3",
+  "regulator": "HKMA",
+  "instrument": "SPM GS-1 Climate Risk Management, V.1 (30.12.2021)",
+  "ref": "5.4.3",
+  "title": "Portfolio monitoring",
+  "obligation": "supervisory guidance",
+  "summary": "Track exposure to transition-sensitive sectors and to collateral exposed to physical risk.",
+  "elements": {
+   "a": "Exposure to sectors sensitive to transition risk is monitored",
+   "b": "Collateral exposed to physical risk is monitored"
+  },
+  "anchor": "more vulnerable",
+  "url": "https://brdr.hkma.gov.hk/eng/doc-ldg/docId/getPdf/20211230-2-EN/GS-1.pdf"
+ },
+ {
+  "id": "HKMA-GS1-5.5.4",
+  "regulator": "HKMA",
+  "instrument": "SPM GS-1 Climate Risk Management, V.1 (30.12.2021)",
+  "ref": "5.5.4",
+  "title": "Counterparty measures",
+  "obligation": "supervisory guidance",
+  "summary": "Mitigation for counterparties out of line with climate strategy.",
+  "elements": {
+   "a": "Measures applied to counterparties not aligned with climate strategy"
+  },
+  "anchor": "lower loan-to-value limit",
+  "url": "https://brdr.hkma.gov.hk/eng/doc-ldg/docId/getPdf/20211230-2-EN/GS-1.pdf"
+ },
+ {
+  "id": "HKMA-GS1-6.2.1",
+  "regulator": "HKMA",
+  "instrument": "SPM GS-1 Climate Risk Management, V.1 (30.12.2021)",
+  "ref": "6.2.1",
+  "title": "TCFD-aligned disclosure",
+  "obligation": "supervisory guidance",
+  "summary": "Climate disclosure aligned at least with TCFD.",
+  "elements": {
+   "a": "Disclosure is aligned with TCFD recommendations"
+  },
+  "anchor": "aligned with TCFD",
+  "url": "https://brdr.hkma.gov.hk/eng/doc-ldg/docId/getPdf/20211230-2-EN/GS-1.pdf"
+ },
+ {
+  "id": "SFC-21EC31-10",
+  "regulator": "SFC",
+  "instrument": "Circular 21EC31 (20 Aug 2021), climate risk under the FMCC",
+  "ref": "10",
+  "title": "Board role (fund manager)",
+  "obligation": "conduct requirement",
+  "summary": "Board role in bringing climate into investment and risk processes, tracking goals, and being informed.",
+  "elements": {
+   "a": "Board or committee role in bringing climate into investment and risk processes",
+   "b": "Board or committee oversees progress on climate goals",
+   "c": "How and how often the board or committee is informed"
+  },
+  "anchor": "oversee progress against goals",
+  "url": "https://apps.sfc.hk/edistributionWeb/api/circular/openFile?lang=EN&refNo=21EC31"
+ },
+ {
+  "id": "SFC-21EC31-11",
+  "regulator": "SFC",
+  "instrument": "Circular 21EC31 (20 Aug 2021), climate risk under the FMCC",
+  "ref": "11",
+  "title": "Management role (fund manager)",
+  "obligation": "conduct requirement",
+  "summary": "Management roles, resources, and controls for climate risk.",
+  "elements": {
+   "a": "Climate risk roles assigned to management",
+   "b": "Staff, training, data or other resources devoted",
+   "c": "Internal controls and written procedures for climate risk"
+  },
+  "anchor": "devote sufficient human and technical resources",
+  "url": "https://apps.sfc.hk/edistributionWeb/api/circular/openFile?lang=EN&refNo=21EC31"
+ },
+ {
+  "id": "SFC-21EC31-13",
+  "regulator": "SFC",
+  "instrument": "Circular 21EC31 (20 Aug 2021), climate risk under the FMCC",
+  "ref": "13",
+  "title": "Climate risk in investment management",
+  "obligation": "conduct requirement",
+  "summary": "Identify material climate risks per fund, use them in investing, and assess performance impact.",
+  "elements": {
+   "a": "Material climate risks identified for each strategy or fund",
+   "b": "Climate risks factored into the investment process",
+   "c": "Impact of climate risks on performance of investments assessed"
+  },
+  "anchor": "factor the material climate-related risks",
+  "url": "https://apps.sfc.hk/edistributionWeb/api/circular/openFile?lang=EN&refNo=21EC31"
+ },
+ {
+  "id": "SFC-21EC31-17",
+  "regulator": "SFC",
+  "instrument": "Circular 21EC31 (20 Aug 2021), climate risk under the FMCC",
+  "ref": "17",
+  "title": "Tools and metrics",
+  "obligation": "conduct requirement",
+  "summary": "Use tools and metrics to quantify climate risk.",
+  "elements": {
+   "a": "Tools or metrics used to quantify climate risk"
+  },
+  "anchor": "appropriate tools and metrics",
+  "url": "https://apps.sfc.hk/edistributionWeb/api/circular/openFile?lang=EN&refNo=21EC31"
+ },
+ {
+  "id": "SFC-21EC31-18(i)",
+  "regulator": "SFC",
+  "instrument": "Circular 21EC31 (20 Aug 2021), climate risk under the FMCC",
+  "ref": "18(i)",
+  "title": "Scenario analysis (large managers)",
+  "obligation": "conduct requirement",
+  "summary": "Large managers assess whether scenario analysis is useful and plan its rollout.",
+  "elements": {
+   "a": "Relevance or usefulness of scenario analysis for funds assessed",
+   "b": "Plan or timetable to implement scenario analysis for funds"
+  },
+  "anchor": "relevance and utility of scenario analysis",
+  "url": "https://apps.sfc.hk/edistributionWeb/api/circular/openFile?lang=EN&refNo=21EC31"
+ },
+ {
+  "id": "SFC-21EC31-22(iii)",
+  "regulator": "SFC",
+  "instrument": "Circular 21EC31 (20 Aug 2021), climate risk under the FMCC",
+  "ref": "22(iii)",
+  "title": "Annual disclosure review",
+  "obligation": "conduct requirement",
+  "summary": "Yearly review of disclosures and prompt notice of material changes to investors.",
+  "elements": {
+   "a": "Climate disclosures reviewed at least yearly",
+   "b": "Investors told of material changes"
+  },
+  "anchor": "review disclosures at least annually",
+  "url": "https://apps.sfc.hk/edistributionWeb/api/circular/openFile?lang=EN&refNo=21EC31"
+ },
+ {
+  "id": "SFC-21EC31-25",
+  "regulator": "SFC",
+  "instrument": "Circular 21EC31 (20 Aug 2021), climate risk under the FMCC",
+  "ref": "25",
+  "title": "Irrelevance exceptions",
+  "obligation": "conduct requirement",
+  "summary": "Disclose the funds or strategies where climate risk is judged irrelevant.",
+  "elements": {
+   "a": "Funds or strategies where climate risk is judged irrelevant are disclosed"
+  },
+  "anchor": "irrelevant to certain types of investment",
+  "url": "https://apps.sfc.hk/edistributionWeb/api/circular/openFile?lang=EN&refNo=21EC31"
+ },
+ {
+  "id": "SFC-21EC31-26(ii)",
+  "regulator": "SFC",
+  "instrument": "Circular 21EC31 (20 Aug 2021), climate risk under the FMCC",
+  "ref": "26(ii)",
+  "title": "Portfolio carbon footprint (large managers)",
+  "obligation": "conduct requirement",
+  "summary": "Fund-level footprint, how it was calculated, its limits, and the share of investments covered.",
+  "elements": {
+   "a": "Portfolio carbon footprint at fund level",
+   "b": "Calculation method, assumptions and limitations",
+   "c": "Proportion of investments covered by the footprint"
+  },
+  "anchor": "portfolio carbon footprints",
+  "url": "https://apps.sfc.hk/edistributionWeb/api/circular/openFile?lang=EN&refNo=21EC31"
+ }
+]
